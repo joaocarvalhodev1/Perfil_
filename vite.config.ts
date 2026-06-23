@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => ({
     port: 5050,
   },
   plugins: [react()].filter(Boolean),
-  base: "/Joaocarlos_Perfil/",
+  base: "/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
