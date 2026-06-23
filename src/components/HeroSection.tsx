@@ -93,7 +93,7 @@ const HeroSection = () => {
               <NeonButton
                 variant="secondary"
                 size="lg"
-                href="/Joao_Carlos.pdf"
+                href={`${import.meta.env.BASE_URL}Joao_Carlos.pdf`}
                 target="_blank"
               >
                 <Download className="w-5 h-5" />
@@ -148,7 +148,7 @@ const HeroSection = () => {
             {/* Ambient light behind image */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-primary/20 rounded-full blur-[100px] -z-10" />
             <img 
-              src="/profile_ph.png" 
+              src={`${import.meta.env.BASE_URL}profile_ph.png`}
               alt="João Carlos" 
               className="object-contain h-[85vh] lg:h-[100vh] w-auto drop-shadow-[0_0_40px_rgba(var(--primary),0.15)] origin-bottom scale-110 lg:scale-125 transition-transform duration-700 hover:scale-[1.15] lg:hover:scale-[1.30]"
             />

@@ -10,7 +10,7 @@ const projects = [
     id: 1,
     title: "Oheim",
     description: "CRM para gestão de clientes, serviços e processos internos para Imobiliária.",
-    image: "/Oheim.png",
+    image: `${import.meta.env.BASE_URL}Oheim.png`,
     technologies: ["React", "Tailwind CSS", "Node.js", "Express", "Prisma", "PostgreSQL"],
     github: "https://github.com/joaocarvalhodev1",
     glowColor: "pink" as const,
@@ -20,7 +20,7 @@ const projects = [
     id: 2,
     title: "Perfil",
     description: "Meu portfólio para apresentação dos meus projetos.",
-    image: "/perfil_project.png",
+    image: `${import.meta.env.BASE_URL}perfil_project.png`,
     technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vite"],
     github: "https://github.com/joaocarvalhodev1",
     glowColor: "cyan" as const,
@@ -34,8 +34,8 @@ const ProjectsSection = () => {
       
       <div className="container mx-auto px-4 relative z-10">
         <SectionTitle
-          title="Projetos"
-          subtitle="Conheça alguns dos meus trabalhos e projetos desenvolvidos"
+          title="Public Projects"
+          subtitle="Conheça alguns dos meus trabalhos open source"
         />
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

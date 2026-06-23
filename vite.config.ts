@@ -6,12 +6,13 @@ import path from "path";
 export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
-    port: 8080,
+    port: 5050,
   },
   plugins: [react()].filter(Boolean),
+  base: "/Joaocarlos_Perfil/",
   resolve: {
-    alias: { 
-      "@": path.resolve(__dirname, "./src"), 
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
     },
   },
 }));
